@@ -1,0 +1,122 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 7.0-c000 1.000000, 0000/00/00-00:00:00        ">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:PresetType="Normal"
+   crs:Cluster=""
+   crs:UUID="9160BA5EB5D96EE5B10D77094DFF44E6"
+   crs:SupportsAmount2="True"
+   crs:SupportsAmount="True"
+   crs:SupportsColor="True"
+   crs:SupportsMonochrome="False"
+   crs:SupportsHighDynamicRange="True"
+   crs:SupportsNormalDynamicRange="True"
+   crs:SupportsSceneReferred="True"
+   crs:SupportsOutputReferred="True"
+   crs:RequiresRGBTables="False"
+   crs:ShowInPresets="True"
+   crs:ShowInQuickActions="False"
+   crs:CameraModelRestriction=""
+   crs:Copyright=""
+   crs:ContactInfo=""
+   crs:Version="19.0"
+   crs:ProcessVersion="11.0"
+   crs:Exposure2012="+0.14"
+   crs:Contrast2012="+16"
+   crs:Highlights2012="-34"
+   crs:Shadows2012="-2"
+   crs:Whites2012="+8"
+   crs:Blacks2012="-12"
+   crs:Clarity2012="+4"
+   crs:Vibrance="+8"
+   crs:Saturation="-3"
+   crs:IncrementalTemperature="+18"
+   crs:IncrementalTint="+7"
+   crs:HueAdjustmentRed="+4"
+   crs:HueAdjustmentYellow="-10"
+   crs:HueAdjustmentGreen="-8"
+   crs:HueAdjustmentAqua="-10"
+   crs:HueAdjustmentBlue="-6"
+   crs:SaturationAdjustmentRed="+10"
+   crs:SaturationAdjustmentOrange="+2"
+   crs:SaturationAdjustmentYellow="-6"
+   crs:SaturationAdjustmentGreen="-22"
+   crs:SaturationAdjustmentAqua="-18"
+   crs:SaturationAdjustmentBlue="-14"
+   crs:LuminanceAdjustmentRed="+2"
+   crs:LuminanceAdjustmentOrange="+10"
+   crs:LuminanceAdjustmentYellow="+6"
+   crs:LuminanceAdjustmentBlue="-10"
+   crs:SplitToningShadowHue="12"
+   crs:SplitToningShadowSaturation="12"
+   crs:SplitToningHighlightHue="38"
+   crs:SplitToningHighlightSaturation="22"
+   crs:SplitToningBalance="+12"
+   crs:GrainAmount="16"
+   crs:GrainSize="22"
+   crs:GrainFrequency="45"
+   crs:PostCropVignetteAmount="-26"
+   crs:PostCropVignetteMidpoint="38"
+   crs:PostCropVignetteFeather="68"
+   crs:ConvertToGrayscale="False"
+   crs:OverrideLookVignette="False"
+   crs:ToneCurveName2012="Custom"
+   crs:CameraProfile="Default Profile"
+   crs:HasSettings="True">
+   <crs:Name>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">42 Contax T2</rdf:li>
+    </rdf:Alt>
+   </crs:Name>
+   <crs:ShortName>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">42 Contax T2</rdf:li>
+    </rdf:Alt>
+   </crs:ShortName>
+   <crs:SortName>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">42 Contax T2</rdf:li>
+    </rdf:Alt>
+   </crs:SortName>
+   <crs:Group>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Kamera Legendaris</rdf:li>
+    </rdf:Alt>
+   </crs:Group>
+   <crs:Description>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Hangat ala flash kamera kompak: kulit cerah, bayangan padat, merah dan emas lembut.</rdf:li>
+    </rdf:Alt>
+   </crs:Description>
+   <crs:ToneCurvePV2012>
+    <rdf:Seq>
+     <rdf:li>0, 3</rdf:li>
+     <rdf:li>56, 42</rdf:li>
+     <rdf:li>128, 138</rdf:li>
+     <rdf:li>200, 218</rdf:li>
+     <rdf:li>255, 248</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012>
+   <crs:ToneCurvePV2012Red>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>128, 134</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Red>
+   <crs:ToneCurvePV2012Green>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Green>
+   <crs:ToneCurvePV2012Blue>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>128, 120</rdf:li>
+     <rdf:li>255, 244</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012Blue>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>
