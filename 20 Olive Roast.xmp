@@ -4,7 +4,7 @@
     xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
    crs:PresetType="Normal"
    crs:Cluster=""
-   crs:UUID="C81D1D51B99C4872A0E817EAC7C8EFA7"
+   crs:UUID="1A4891E1F3AE432FB2EA2738D4D0C17B"
    crs:SupportsAmount2="True"
    crs:SupportsAmount="True"
    crs:SupportsColor="True"
@@ -21,70 +21,70 @@
    crs:ContactInfo=""
    crs:Version="19.0"
    crs:ProcessVersion="11.0"
-   crs:Contrast2012="+14"
-   crs:Highlights2012="-30"
-   crs:Shadows2012="+12"
-   crs:Whites2012="-12"
-   crs:Blacks2012="-8"
+   crs:Contrast2012="+12"
+   crs:Highlights2012="-24"
+   crs:Shadows2012="+4"
+   crs:Whites2012="-14"
+   crs:Blacks2012="-4"
    crs:Texture="0"
-   crs:Clarity2012="0"
-   crs:Dehaze="+3"
-   crs:Vibrance="+2"
+   crs:Clarity2012="+6"
+   crs:Dehaze="0"
+   crs:Vibrance="-14"
    crs:Saturation="0"
-   crs:HueAdjustmentRed="+5"
-   crs:HueAdjustmentOrange="0"
-   crs:HueAdjustmentYellow="-24"
-   crs:HueAdjustmentGreen="-45"
-   crs:HueAdjustmentAqua="-25"
-   crs:HueAdjustmentBlue="-5"
+   crs:HueAdjustmentRed="+10"
+   crs:HueAdjustmentOrange="-2"
+   crs:HueAdjustmentYellow="-20"
+   crs:HueAdjustmentGreen="-30"
+   crs:HueAdjustmentAqua="-20"
+   crs:HueAdjustmentBlue="0"
    crs:HueAdjustmentPurple="0"
    crs:HueAdjustmentMagenta="0"
-   crs:SaturationAdjustmentRed="-8"
-   crs:SaturationAdjustmentOrange="-4"
-   crs:SaturationAdjustmentYellow="-12"
-   crs:SaturationAdjustmentGreen="-24"
-   crs:SaturationAdjustmentAqua="-25"
-   crs:SaturationAdjustmentBlue="-32"
-   crs:SaturationAdjustmentPurple="-35"
-   crs:SaturationAdjustmentMagenta="-35"
-   crs:LuminanceAdjustmentRed="-2"
-   crs:LuminanceAdjustmentOrange="+6"
-   crs:LuminanceAdjustmentYellow="-4"
-   crs:LuminanceAdjustmentGreen="-12"
-   crs:LuminanceAdjustmentAqua="-8"
-   crs:LuminanceAdjustmentBlue="-12"
+   crs:SaturationAdjustmentRed="-6"
+   crs:SaturationAdjustmentOrange="+4"
+   crs:SaturationAdjustmentYellow="-24"
+   crs:SaturationAdjustmentGreen="-30"
+   crs:SaturationAdjustmentAqua="-50"
+   crs:SaturationAdjustmentBlue="-55"
+   crs:SaturationAdjustmentPurple="-40"
+   crs:SaturationAdjustmentMagenta="-40"
+   crs:LuminanceAdjustmentRed="-8"
+   crs:LuminanceAdjustmentOrange="-4"
+   crs:LuminanceAdjustmentYellow="-10"
+   crs:LuminanceAdjustmentGreen="-18"
+   crs:LuminanceAdjustmentAqua="-6"
+   crs:LuminanceAdjustmentBlue="-8"
    crs:LuminanceAdjustmentPurple="0"
    crs:LuminanceAdjustmentMagenta="0"
-   crs:SplitToningShadowHue="190"
-   crs:SplitToningShadowSaturation="10"
-   crs:SplitToningHighlightHue="48"
-   crs:SplitToningHighlightSaturation="13"
-   crs:SplitToningBalance="-12"
+   crs:SplitToningShadowHue="62"
+   crs:SplitToningShadowSaturation="9"
+   crs:SplitToningHighlightHue="40"
+   crs:SplitToningHighlightSaturation="15"
+   crs:SplitToningBalance="0"
    crs:ColorGradeMidtoneHue="0"
    crs:ColorGradeMidtoneSat="0"
    crs:ColorGradeShadowLum="0"
    crs:ColorGradeMidtoneLum="0"
    crs:ColorGradeHighlightLum="0"
-   crs:ColorGradeBlending="50"
+   crs:ColorGradeBlending="60"
    crs:ColorGradeGlobalHue="0"
    crs:ColorGradeGlobalSat="0"
    crs:ColorGradeGlobalLum="0"
-   crs:GrainAmount="25"
-   crs:GrainSize="27"
-   crs:GrainFrequency="55"
+   crs:GrainAmount="20"
+   crs:GrainSize="24"
+   crs:GrainFrequency="45"
    crs:Glow="0"
-   crs:PostCropVignetteAmount="-6"
+   crs:PostCropVignetteAmount="-18"
    crs:PostCropVignetteMidpoint="45"
    crs:PostCropVignetteFeather="80"
    crs:PostCropVignetteHighlightContrast="20"
    crs:ConvertToGrayscale="False"
-   crs:OverrideLookVignette="True"
+   crs:OverrideLookVignette="False"
    crs:ToneCurveName2012="Custom"
    crs:CameraProfile="Default Profile"
    crs:HasSettings="True">
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">10 Olive Street</rdf:li>
+     <rdf:li xml:lang="x-default">20 Olive Roast</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>
@@ -94,34 +94,34 @@
    </crs:ShortName>
    <crs:SortName>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">10 Olive Street</rdf:li>
+     <rdf:li xml:lang="x-default">20 Olive Roast</rdf:li>
     </rdf:Alt>
    </crs:SortName>
    <crs:Group>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Fujifilm Inspired</rdf:li>
+     <rdf:li xml:lang="x-default">Cafe and Travel Tones</rdf:li>
     </rdf:Alt>
    </crs:Group>
    <crs:Description>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Hijau olive gelap, cokelat hangat, bayangan sedikit dingin; untuk street photography.</rdf:li>
+     <rdf:li xml:lang="x-default">Gelap hangat bernuansa cokelat dan zaitun; untuk kopi, kayu, dan sudut kafe.</rdf:li>
     </rdf:Alt>
    </crs:Description>
    <crs:ToneCurvePV2012>
     <rdf:Seq>
-     <rdf:li>0, 13</rdf:li>
-     <rdf:li>48, 34</rdf:li>
-     <rdf:li>128, 122</rdf:li>
-     <rdf:li>208, 213</rdf:li>
-     <rdf:li>255, 247</rdf:li>
+     <rdf:li>0, 5</rdf:li>
+     <rdf:li>64, 44</rdf:li>
+     <rdf:li>128, 102</rdf:li>
+     <rdf:li>192, 170</rdf:li>
+     <rdf:li>255, 236</rdf:li>
     </rdf:Seq>
    </crs:ToneCurvePV2012>
    <crs:ToneCurvePV2012Red>
     <rdf:Seq>
      <rdf:li>0, 0</rdf:li>
-     <rdf:li>64, 64</rdf:li>
-     <rdf:li>128, 128</rdf:li>
-     <rdf:li>192, 192</rdf:li>
+     <rdf:li>64, 65</rdf:li>
+     <rdf:li>128, 132</rdf:li>
+     <rdf:li>192, 195</rdf:li>
      <rdf:li>255, 255</rdf:li>
     </rdf:Seq>
    </crs:ToneCurvePV2012Red>
@@ -129,18 +129,18 @@
     <rdf:Seq>
      <rdf:li>0, 0</rdf:li>
      <rdf:li>64, 64</rdf:li>
-     <rdf:li>128, 128</rdf:li>
+     <rdf:li>128, 129</rdf:li>
      <rdf:li>192, 192</rdf:li>
-     <rdf:li>255, 255</rdf:li>
+     <rdf:li>255, 253</rdf:li>
     </rdf:Seq>
    </crs:ToneCurvePV2012Green>
    <crs:ToneCurvePV2012Blue>
     <rdf:Seq>
-     <rdf:li>0, 0</rdf:li>
-     <rdf:li>64, 64</rdf:li>
-     <rdf:li>128, 128</rdf:li>
-     <rdf:li>192, 192</rdf:li>
-     <rdf:li>255, 255</rdf:li>
+     <rdf:li>0, 2</rdf:li>
+     <rdf:li>64, 61</rdf:li>
+     <rdf:li>128, 121</rdf:li>
+     <rdf:li>192, 178</rdf:li>
+     <rdf:li>255, 240</rdf:li>
     </rdf:Seq>
    </crs:ToneCurvePV2012Blue>
   </rdf:Description>

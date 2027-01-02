@@ -21,15 +21,15 @@
    crs:ContactInfo=""
    crs:Version="19.0"
    crs:ProcessVersion="11.0"
-   crs:Contrast2012="+8"
+   crs:Contrast2012="+6"
    crs:Highlights2012="-45"
    crs:Shadows2012="+18"
    crs:Whites2012="-20"
    crs:Blacks2012="+8"
    crs:Texture="0"
-   crs:Clarity2012="-6"
+   crs:Clarity2012="-8"
    crs:Dehaze="-2"
-   crs:Vibrance="+12"
+   crs:Vibrance="+10"
    crs:Saturation="0"
    crs:HueAdjustmentRed="+4"
    crs:HueAdjustmentOrange="-8"
@@ -39,12 +39,12 @@
    crs:HueAdjustmentBlue="-8"
    crs:HueAdjustmentPurple="0"
    crs:HueAdjustmentMagenta="0"
-   crs:SaturationAdjustmentRed="+10"
-   crs:SaturationAdjustmentOrange="+10"
+   crs:SaturationAdjustmentRed="+8"
+   crs:SaturationAdjustmentOrange="+8"
    crs:SaturationAdjustmentYellow="+4"
-   crs:SaturationAdjustmentGreen="-32"
-   crs:SaturationAdjustmentAqua="-20"
-   crs:SaturationAdjustmentBlue="-22"
+   crs:SaturationAdjustmentGreen="-30"
+   crs:SaturationAdjustmentAqua="-18"
+   crs:SaturationAdjustmentBlue="-20"
    crs:SaturationAdjustmentPurple="-25"
    crs:SaturationAdjustmentMagenta="-20"
    crs:LuminanceAdjustmentRed="0"
@@ -56,9 +56,9 @@
    crs:LuminanceAdjustmentPurple="0"
    crs:LuminanceAdjustmentMagenta="0"
    crs:SplitToningShadowHue="28"
-   crs:SplitToningShadowSaturation="14"
+   crs:SplitToningShadowSaturation="12"
    crs:SplitToningHighlightHue="35"
-   crs:SplitToningHighlightSaturation="32"
+   crs:SplitToningHighlightSaturation="30"
    crs:SplitToningBalance="+25"
    crs:ColorGradeMidtoneHue="0"
    crs:ColorGradeMidtoneSat="0"
@@ -76,6 +76,8 @@
    crs:PostCropVignetteAmount="-6"
    crs:PostCropVignetteMidpoint="45"
    crs:PostCropVignetteFeather="80"
+   crs:PostCropVignetteRoundness="0"
+   crs:PostCropVignetteStyle="1"
    crs:PostCropVignetteHighlightContrast="20"
    crs:ConvertToGrayscale="False"
    crs:OverrideLookVignette="True"
@@ -99,12 +101,12 @@
    </crs:SortName>
    <crs:Group>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Kodak &amp; Warm Analog</rdf:li>
+     <rdf:li xml:lang="x-default">Kodak Inspired - 15 Tones</rdf:li>
     </rdf:Alt>
    </crs:Group>
    <crs:Description>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Amber dan oranye kuat dengan highlight keemasan; untuk sore hari.</rdf:li>
+     <rdf:li xml:lang="x-default">Amber dan oranye kuat dengan highlight keemasan; untuk sore hari. Desain orisinal terinspirasi nuansa Kodak; bukan preset resmi atau simulasi film terukur.</rdf:li>
     </rdf:Alt>
    </crs:Description>
    <crs:ToneCurvePV2012>

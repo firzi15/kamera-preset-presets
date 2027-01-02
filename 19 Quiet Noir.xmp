@@ -4,7 +4,7 @@
     xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
    crs:PresetType="Normal"
    crs:Cluster=""
-   crs:UUID="A92EE06A64304CC28C1D3E13F4B8D317"
+   crs:UUID="E8D025E766FD4E3FA72ED74ED9E5B068"
    crs:SupportsAmount2="True"
    crs:SupportsAmount="True"
    crs:SupportsColor="True"
@@ -21,45 +21,45 @@
    crs:ContactInfo=""
    crs:Version="19.0"
    crs:ProcessVersion="11.0"
-   crs:Contrast2012="+14"
-   crs:Highlights2012="-26"
-   crs:Shadows2012="+6"
-   crs:Whites2012="-8"
-   crs:Blacks2012="+4"
+   crs:Contrast2012="+10"
+   crs:Highlights2012="-24"
+   crs:Shadows2012="-6"
+   crs:Whites2012="-18"
+   crs:Blacks2012="-10"
    crs:Texture="0"
-   crs:Clarity2012="+10"
+   crs:Clarity2012="+8"
    crs:Dehaze="0"
-   crs:Vibrance="-6"
+   crs:Vibrance="-30"
    crs:Saturation="0"
-   crs:HueAdjustmentRed="+2"
-   crs:HueAdjustmentOrange="-2"
-   crs:HueAdjustmentYellow="-14"
-   crs:HueAdjustmentGreen="+12"
-   crs:HueAdjustmentAqua="+6"
-   crs:HueAdjustmentBlue="-14"
+   crs:HueAdjustmentRed="0"
+   crs:HueAdjustmentOrange="0"
+   crs:HueAdjustmentYellow="-6"
+   crs:HueAdjustmentGreen="+18"
+   crs:HueAdjustmentAqua="0"
+   crs:HueAdjustmentBlue="-6"
    crs:HueAdjustmentPurple="0"
    crs:HueAdjustmentMagenta="0"
-   crs:SaturationAdjustmentRed="+18"
-   crs:SaturationAdjustmentOrange="-4"
-   crs:SaturationAdjustmentYellow="-30"
-   crs:SaturationAdjustmentGreen="-40"
-   crs:SaturationAdjustmentAqua="-18"
-   crs:SaturationAdjustmentBlue="-20"
-   crs:SaturationAdjustmentPurple="0"
-   crs:SaturationAdjustmentMagenta="0"
-   crs:LuminanceAdjustmentRed="-2"
-   crs:LuminanceAdjustmentOrange="+2"
-   crs:LuminanceAdjustmentYellow="0"
-   crs:LuminanceAdjustmentGreen="-12"
-   crs:LuminanceAdjustmentAqua="0"
+   crs:SaturationAdjustmentRed="-18"
+   crs:SaturationAdjustmentOrange="-12"
+   crs:SaturationAdjustmentYellow="-40"
+   crs:SaturationAdjustmentGreen="-46"
+   crs:SaturationAdjustmentAqua="-34"
+   crs:SaturationAdjustmentBlue="-22"
+   crs:SaturationAdjustmentPurple="-14"
+   crs:SaturationAdjustmentMagenta="-24"
+   crs:LuminanceAdjustmentRed="-6"
+   crs:LuminanceAdjustmentOrange="0"
+   crs:LuminanceAdjustmentYellow="-8"
+   crs:LuminanceAdjustmentGreen="-18"
+   crs:LuminanceAdjustmentAqua="-8"
    crs:LuminanceAdjustmentBlue="-10"
    crs:LuminanceAdjustmentPurple="0"
    crs:LuminanceAdjustmentMagenta="0"
-   crs:SplitToningShadowHue="205"
-   crs:SplitToningShadowSaturation="10"
-   crs:SplitToningHighlightHue="8"
-   crs:SplitToningHighlightSaturation="14"
-   crs:SplitToningBalance="0"
+   crs:SplitToningShadowHue="212"
+   crs:SplitToningShadowSaturation="5"
+   crs:SplitToningHighlightHue="40"
+   crs:SplitToningHighlightSaturation="5"
+   crs:SplitToningBalance="-6"
    crs:ColorGradeMidtoneHue="0"
    crs:ColorGradeMidtoneSat="0"
    crs:ColorGradeShadowLum="0"
@@ -69,22 +69,22 @@
    crs:ColorGradeGlobalHue="0"
    crs:ColorGradeGlobalSat="0"
    crs:ColorGradeGlobalLum="0"
-   crs:GrainAmount="34"
-   crs:GrainSize="28"
+   crs:GrainAmount="18"
+   crs:GrainSize="24"
    crs:GrainFrequency="45"
    crs:Glow="0"
-   crs:PostCropVignetteAmount="-10"
+   crs:PostCropVignetteAmount="-22"
    crs:PostCropVignetteMidpoint="45"
    crs:PostCropVignetteFeather="80"
    crs:PostCropVignetteHighlightContrast="20"
    crs:ConvertToGrayscale="False"
-   crs:OverrideLookVignette="True"
+   crs:OverrideLookVignette="False"
    crs:ToneCurveName2012="Custom"
    crs:CameraProfile="Default Profile"
    crs:HasSettings="True">
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">25 Matte Avenue</rdf:li>
+     <rdf:li xml:lang="x-default">19 Quiet Noir</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>
@@ -94,26 +94,26 @@
    </crs:ShortName>
    <crs:SortName>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">25 Matte Avenue</rdf:li>
+     <rdf:li xml:lang="x-default">19 Quiet Noir</rdf:li>
     </rdf:Alt>
    </crs:SortName>
    <crs:Group>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Retro, Matte &amp; Monochrome</rdf:li>
+     <rdf:li xml:lang="x-default">Cafe and Travel Tones</rdf:li>
     </rdf:Alt>
    </crs:Group>
    <crs:Description>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Film jalanan matte, hijau kalem, merah tetap menonjol; untuk street dan kota tua.</rdf:li>
+     <rdf:li xml:lang="x-default">Gelap, warna redup, hitam netral sejuk; untuk suasana mendung, potret moody, dan still life.</rdf:li>
     </rdf:Alt>
    </crs:Description>
    <crs:ToneCurvePV2012>
     <rdf:Seq>
-     <rdf:li>0, 20</rdf:li>
-     <rdf:li>64, 58</rdf:li>
-     <rdf:li>128, 126</rdf:li>
-     <rdf:li>192, 196</rdf:li>
-     <rdf:li>255, 244</rdf:li>
+     <rdf:li>0, 3</rdf:li>
+     <rdf:li>64, 38</rdf:li>
+     <rdf:li>128, 92</rdf:li>
+     <rdf:li>192, 156</rdf:li>
+     <rdf:li>255, 226</rdf:li>
     </rdf:Seq>
    </crs:ToneCurvePV2012>
    <crs:ToneCurvePV2012Red>
@@ -136,11 +136,11 @@
    </crs:ToneCurvePV2012Green>
    <crs:ToneCurvePV2012Blue>
     <rdf:Seq>
-     <rdf:li>0, 0</rdf:li>
-     <rdf:li>64, 64</rdf:li>
-     <rdf:li>128, 128</rdf:li>
+     <rdf:li>0, 1</rdf:li>
+     <rdf:li>64, 65</rdf:li>
+     <rdf:li>128, 129</rdf:li>
      <rdf:li>192, 192</rdf:li>
-     <rdf:li>255, 255</rdf:li>
+     <rdf:li>255, 253</rdf:li>
     </rdf:Seq>
    </crs:ToneCurvePV2012Blue>
   </rdf:Description>
