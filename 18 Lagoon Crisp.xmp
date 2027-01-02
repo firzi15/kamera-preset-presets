@@ -36,14 +36,14 @@
    crs:HueAdjustmentYellow="-10"
    crs:HueAdjustmentGreen="+22"
    crs:HueAdjustmentAqua="+4"
-   crs:HueAdjustmentBlue="-62"
+   crs:HueAdjustmentBlue="-58"
    crs:HueAdjustmentPurple="0"
    crs:HueAdjustmentMagenta="0"
    crs:SaturationAdjustmentRed="+8"
    crs:SaturationAdjustmentOrange="+6"
    crs:SaturationAdjustmentYellow="-18"
    crs:SaturationAdjustmentGreen="-14"
-   crs:SaturationAdjustmentAqua="+10"
+   crs:SaturationAdjustmentAqua="+12"
    crs:SaturationAdjustmentBlue="-4"
    crs:SaturationAdjustmentPurple="-20"
    crs:SaturationAdjustmentMagenta="0"
@@ -65,7 +65,7 @@
    crs:ColorGradeShadowLum="0"
    crs:ColorGradeMidtoneLum="0"
    crs:ColorGradeHighlightLum="0"
-   crs:ColorGradeBlending="45"
+   crs:ColorGradeBlending="50"
    crs:ColorGradeGlobalHue="0"
    crs:ColorGradeGlobalSat="0"
    crs:ColorGradeGlobalLum="0"
@@ -78,7 +78,7 @@
    crs:PostCropVignetteFeather="80"
    crs:PostCropVignetteHighlightContrast="20"
    crs:ConvertToGrayscale="False"
-   crs:OverrideLookVignette="False"
+   crs:OverrideLookVignette="True"
    crs:ToneCurveName2012="Custom"
    crs:CameraProfile="Default Profile"
    crs:HasSettings="True">
@@ -99,12 +99,12 @@
    </crs:SortName>
    <crs:Group>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Cafe and Travel Tones</rdf:li>
+     <rdf:li xml:lang="x-default">Cinema, Teal &amp; Night</rdf:li>
     </rdf:Alt>
    </crs:Group>
    <crs:Description>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Langit dan laut biru toska, pasir hangat, detail tajam; untuk pantai dan liburan.</rdf:li>
+     <rdf:li xml:lang="x-default">Langit dan laut biru toska tajam, pasir hangat; untuk pantai dan liburan.</rdf:li>
     </rdf:Alt>
    </crs:Description>
    <crs:ToneCurvePV2012>
@@ -136,11 +136,11 @@
    </crs:ToneCurvePV2012Green>
    <crs:ToneCurvePV2012Blue>
     <rdf:Seq>
-     <rdf:li>0, 3</rdf:li>
-     <rdf:li>64, 66</rdf:li>
-     <rdf:li>128, 129</rdf:li>
-     <rdf:li>192, 191</rdf:li>
-     <rdf:li>255, 253</rdf:li>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>64, 64</rdf:li>
+     <rdf:li>128, 128</rdf:li>
+     <rdf:li>192, 192</rdf:li>
+     <rdf:li>255, 255</rdf:li>
     </rdf:Seq>
    </crs:ToneCurvePV2012Blue>
   </rdf:Description>

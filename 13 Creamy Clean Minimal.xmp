@@ -4,7 +4,7 @@
     xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
    crs:PresetType="Normal"
    crs:Cluster=""
-   crs:UUID="438ECD30FB8048ACA2DBF7C37FB99106"
+   crs:UUID="CDFC7F33E0DC5208A4921E42F2051EAD"
    crs:SupportsAmount2="True"
    crs:SupportsAmount="True"
    crs:SupportsColor="True"
@@ -21,45 +21,45 @@
    crs:ContactInfo=""
    crs:Version="19.0"
    crs:ProcessVersion="11.0"
-   crs:Contrast2012="-14"
-   crs:Highlights2012="-35"
-   crs:Shadows2012="+18"
-   crs:Whites2012="-28"
-   crs:Blacks2012="+26"
+   crs:Contrast2012="-8"
+   crs:Highlights2012="-25"
+   crs:Shadows2012="+20"
+   crs:Whites2012="-10"
+   crs:Blacks2012="+12"
    crs:Texture="0"
-   crs:Clarity2012="-5"
-   crs:Dehaze="-5"
-   crs:Vibrance="-16"
-   crs:Saturation="0"
-   crs:HueAdjustmentRed="+5"
-   crs:HueAdjustmentOrange="-2"
-   crs:HueAdjustmentYellow="-24"
-   crs:HueAdjustmentGreen="-38"
-   crs:HueAdjustmentAqua="-18"
-   crs:HueAdjustmentBlue="-8"
+   crs:Clarity2012="-6"
+   crs:Dehaze="0"
+   crs:Vibrance="-12"
+   crs:Saturation="-5"
+   crs:HueAdjustmentRed="0"
+   crs:HueAdjustmentOrange="0"
+   crs:HueAdjustmentYellow="0"
+   crs:HueAdjustmentGreen="0"
+   crs:HueAdjustmentAqua="0"
+   crs:HueAdjustmentBlue="0"
    crs:HueAdjustmentPurple="0"
    crs:HueAdjustmentMagenta="0"
-   crs:SaturationAdjustmentRed="-20"
-   crs:SaturationAdjustmentOrange="-12"
-   crs:SaturationAdjustmentYellow="-24"
-   crs:SaturationAdjustmentGreen="-45"
-   crs:SaturationAdjustmentAqua="-35"
-   crs:SaturationAdjustmentBlue="-38"
-   crs:SaturationAdjustmentPurple="-40"
-   crs:SaturationAdjustmentMagenta="-38"
-   crs:LuminanceAdjustmentRed="+2"
-   crs:LuminanceAdjustmentOrange="+7"
-   crs:LuminanceAdjustmentYellow="+6"
+   crs:SaturationAdjustmentRed="0"
+   crs:SaturationAdjustmentOrange="0"
+   crs:SaturationAdjustmentYellow="-20"
+   crs:SaturationAdjustmentGreen="-30"
+   crs:SaturationAdjustmentAqua="0"
+   crs:SaturationAdjustmentBlue="-25"
+   crs:SaturationAdjustmentPurple="0"
+   crs:SaturationAdjustmentMagenta="0"
+   crs:LuminanceAdjustmentRed="0"
+   crs:LuminanceAdjustmentOrange="+8"
+   crs:LuminanceAdjustmentYellow="+10"
    crs:LuminanceAdjustmentGreen="0"
-   crs:LuminanceAdjustmentAqua="-2"
-   crs:LuminanceAdjustmentBlue="-5"
+   crs:LuminanceAdjustmentAqua="0"
+   crs:LuminanceAdjustmentBlue="0"
    crs:LuminanceAdjustmentPurple="0"
    crs:LuminanceAdjustmentMagenta="0"
-   crs:SplitToningShadowHue="48"
-   crs:SplitToningShadowSaturation="14"
-   crs:SplitToningHighlightHue="42"
-   crs:SplitToningHighlightSaturation="24"
-   crs:SplitToningBalance="+10"
+   crs:SplitToningShadowHue="0"
+   crs:SplitToningShadowSaturation="0"
+   crs:SplitToningHighlightHue="45"
+   crs:SplitToningHighlightSaturation="12"
+   crs:SplitToningBalance="+15"
    crs:ColorGradeMidtoneHue="0"
    crs:ColorGradeMidtoneSat="0"
    crs:ColorGradeShadowLum="0"
@@ -69,24 +69,22 @@
    crs:ColorGradeGlobalHue="0"
    crs:ColorGradeGlobalSat="0"
    crs:ColorGradeGlobalLum="0"
-   crs:GrainAmount="42"
-   crs:GrainSize="32"
-   crs:GrainFrequency="70"
+   crs:GrainAmount="8"
+   crs:GrainSize="20"
+   crs:GrainFrequency="35"
    crs:Glow="0"
-   crs:PostCropVignetteAmount="-6"
+   crs:PostCropVignetteAmount="0"
    crs:PostCropVignetteMidpoint="45"
    crs:PostCropVignetteFeather="80"
-   crs:PostCropVignetteRoundness="0"
-   crs:PostCropVignetteStyle="1"
    crs:PostCropVignetteHighlightContrast="20"
    crs:ConvertToGrayscale="False"
-   crs:OverrideLookVignette="True"
+   crs:OverrideLookVignette="False"
    crs:ToneCurveName2012="Custom"
    crs:CameraProfile="Default Profile"
    crs:HasSettings="True">
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">15 Nostalgia Grain</rdf:li>
+     <rdf:li xml:lang="x-default">13 Creamy Clean Minimal</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>
@@ -96,53 +94,53 @@
    </crs:ShortName>
    <crs:SortName>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">15 Nostalgia Grain</rdf:li>
+     <rdf:li xml:lang="x-default">13 Creamy Clean Minimal</rdf:li>
     </rdf:Alt>
    </crs:SortName>
    <crs:Group>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Kodak Inspired - 15 Tones</rdf:li>
+     <rdf:li xml:lang="x-default">Cafe, Moody &amp; Editorial</rdf:li>
     </rdf:Alt>
    </crs:Group>
    <crs:Description>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Sepia ringan, hijau pudar, grain lebih kuat; untuk suasana nostalgia. Desain orisinal terinspirasi nuansa Kodak; bukan preset resmi atau simulasi film terukur.</rdf:li>
+     <rdf:li xml:lang="x-default">Highlight putih krem lembut, bayangan netral gelap tanpa pecah; untuk produk &amp; interior.</rdf:li>
     </rdf:Alt>
    </crs:Description>
    <crs:ToneCurvePV2012>
     <rdf:Seq>
-     <rdf:li>0, 29</rdf:li>
-     <rdf:li>48, 49</rdf:li>
-     <rdf:li>128, 127</rdf:li>
-     <rdf:li>208, 201</rdf:li>
-     <rdf:li>255, 232</rdf:li>
+     <rdf:li>0, 12</rdf:li>
+     <rdf:li>48, 46</rdf:li>
+     <rdf:li>128, 132</rdf:li>
+     <rdf:li>208, 214</rdf:li>
+     <rdf:li>255, 248</rdf:li>
     </rdf:Seq>
    </crs:ToneCurvePV2012>
    <crs:ToneCurvePV2012Red>
     <rdf:Seq>
-     <rdf:li>0, 6</rdf:li>
-     <rdf:li>64, 70</rdf:li>
-     <rdf:li>128, 134</rdf:li>
-     <rdf:li>192, 198</rdf:li>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>64, 64</rdf:li>
+     <rdf:li>128, 128</rdf:li>
+     <rdf:li>192, 192</rdf:li>
      <rdf:li>255, 255</rdf:li>
     </rdf:Seq>
    </crs:ToneCurvePV2012Red>
    <crs:ToneCurvePV2012Green>
     <rdf:Seq>
-     <rdf:li>0, 2</rdf:li>
-     <rdf:li>64, 66</rdf:li>
-     <rdf:li>128, 130</rdf:li>
-     <rdf:li>192, 194</rdf:li>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>64, 64</rdf:li>
+     <rdf:li>128, 128</rdf:li>
+     <rdf:li>192, 192</rdf:li>
      <rdf:li>255, 255</rdf:li>
     </rdf:Seq>
    </crs:ToneCurvePV2012Green>
    <crs:ToneCurvePV2012Blue>
     <rdf:Seq>
      <rdf:li>0, 0</rdf:li>
-     <rdf:li>64, 57</rdf:li>
-     <rdf:li>128, 121</rdf:li>
-     <rdf:li>192, 185</rdf:li>
-     <rdf:li>255, 248</rdf:li>
+     <rdf:li>64, 64</rdf:li>
+     <rdf:li>128, 128</rdf:li>
+     <rdf:li>192, 192</rdf:li>
+     <rdf:li>255, 255</rdf:li>
     </rdf:Seq>
    </crs:ToneCurvePV2012Blue>
   </rdf:Description>

@@ -21,13 +21,13 @@
    crs:ContactInfo=""
    crs:Version="19.0"
    crs:ProcessVersion="11.0"
-   crs:Contrast2012="-18"
+   crs:Contrast2012="-16"
    crs:Highlights2012="-40"
    crs:Shadows2012="+35"
-   crs:Whites2012="-18"
+   crs:Whites2012="-16"
    crs:Blacks2012="+22"
    crs:Texture="0"
-   crs:Clarity2012="-15"
+   crs:Clarity2012="-14"
    crs:Dehaze="-4"
    crs:Vibrance="-12"
    crs:Saturation="0"
@@ -58,7 +58,7 @@
    crs:SplitToningShadowHue="45"
    crs:SplitToningShadowSaturation="5"
    crs:SplitToningHighlightHue="330"
-   crs:SplitToningHighlightSaturation="9"
+   crs:SplitToningHighlightSaturation="10"
    crs:SplitToningBalance="+20"
    crs:ColorGradeMidtoneHue="0"
    crs:ColorGradeMidtoneSat="0"
@@ -99,12 +99,12 @@
    </crs:SortName>
    <crs:Group>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Kodak Inspired - 15 Tones</rdf:li>
+     <rdf:li xml:lang="x-default">Kodak &amp; Warm Analog</rdf:li>
     </rdf:Alt>
    </crs:Group>
    <crs:Description>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Pastel cerah dengan pink tipis dan bayangan lembut; untuk foto lifestyle. Desain orisinal terinspirasi nuansa Kodak; bukan preset resmi atau simulasi film terukur.</rdf:li>
+     <rdf:li xml:lang="x-default">Pastel cerah airy dengan pink tipis dan bayangan lembut; untuk foto indoor dan lifestyle.</rdf:li>
     </rdf:Alt>
    </crs:Description>
    <crs:ToneCurvePV2012>

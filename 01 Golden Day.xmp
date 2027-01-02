@@ -21,30 +21,30 @@
    crs:ContactInfo=""
    crs:Version="19.0"
    crs:ProcessVersion="11.0"
-   crs:Contrast2012="+12"
-   crs:Highlights2012="-28"
+   crs:Contrast2012="+14"
+   crs:Highlights2012="-30"
    crs:Shadows2012="+18"
    crs:Whites2012="-8"
-   crs:Blacks2012="+5"
+   crs:Blacks2012="+8"
    crs:Texture="0"
    crs:Clarity2012="-4"
    crs:Dehaze="0"
-   crs:Vibrance="+10"
-   crs:Saturation="0"
+   crs:Vibrance="+12"
+   crs:Saturation="-2"
    crs:HueAdjustmentRed="+3"
    crs:HueAdjustmentOrange="-2"
    crs:HueAdjustmentYellow="-18"
-   crs:HueAdjustmentGreen="-24"
+   crs:HueAdjustmentGreen="-26"
    crs:HueAdjustmentAqua="-12"
-   crs:HueAdjustmentBlue="-8"
+   crs:HueAdjustmentBlue="-10"
    crs:HueAdjustmentPurple="0"
    crs:HueAdjustmentMagenta="0"
-   crs:SaturationAdjustmentRed="+3"
-   crs:SaturationAdjustmentOrange="+3"
+   crs:SaturationAdjustmentRed="+4"
+   crs:SaturationAdjustmentOrange="+2"
    crs:SaturationAdjustmentYellow="+8"
-   crs:SaturationAdjustmentGreen="-6"
-   crs:SaturationAdjustmentAqua="-5"
-   crs:SaturationAdjustmentBlue="-10"
+   crs:SaturationAdjustmentGreen="-18"
+   crs:SaturationAdjustmentAqua="-8"
+   crs:SaturationAdjustmentBlue="-12"
    crs:SaturationAdjustmentPurple="-18"
    crs:SaturationAdjustmentMagenta="-15"
    crs:LuminanceAdjustmentRed="0"
@@ -52,13 +52,13 @@
    crs:LuminanceAdjustmentYellow="+10"
    crs:LuminanceAdjustmentGreen="0"
    crs:LuminanceAdjustmentAqua="0"
-   crs:LuminanceAdjustmentBlue="-4"
+   crs:LuminanceAdjustmentBlue="-6"
    crs:LuminanceAdjustmentPurple="0"
    crs:LuminanceAdjustmentMagenta="0"
    crs:SplitToningShadowHue="215"
    crs:SplitToningShadowSaturation="5"
-   crs:SplitToningHighlightHue="42"
-   crs:SplitToningHighlightSaturation="17"
+   crs:SplitToningHighlightHue="44"
+   crs:SplitToningHighlightSaturation="18"
    crs:SplitToningBalance="+12"
    crs:ColorGradeMidtoneHue="0"
    crs:ColorGradeMidtoneSat="0"
@@ -69,7 +69,7 @@
    crs:ColorGradeGlobalHue="0"
    crs:ColorGradeGlobalSat="0"
    crs:ColorGradeGlobalLum="0"
-   crs:GrainAmount="18"
+   crs:GrainAmount="16"
    crs:GrainSize="24"
    crs:GrainFrequency="45"
    crs:Glow="0"
@@ -99,12 +99,12 @@
    </crs:SortName>
    <crs:Group>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Kodak Inspired - 15 Tones</rdf:li>
+     <rdf:li xml:lang="x-default">Kodak &amp; Warm Analog</rdf:li>
     </rdf:Alt>
    </crs:Group>
    <crs:Description>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Kuning keemasan, biru lembut, kontras sedang; untuk outdoor siang. Desain orisinal terinspirasi nuansa Kodak; bukan preset resmi atau simulasi film terukur.</rdf:li>
+     <rdf:li xml:lang="x-default">Kuning keemasan cerah, biru lembut, kontras sedang; untuk outdoor siang.</rdf:li>
     </rdf:Alt>
    </crs:Description>
    <crs:ToneCurvePV2012>

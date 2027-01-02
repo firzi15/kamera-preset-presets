@@ -23,28 +23,28 @@
    crs:ProcessVersion="11.0"
    crs:Contrast2012="-8"
    crs:Highlights2012="-35"
-   crs:Shadows2012="+26"
+   crs:Shadows2012="+28"
    crs:Whites2012="-14"
-   crs:Blacks2012="+12"
+   crs:Blacks2012="+14"
    crs:Texture="0"
-   crs:Clarity2012="-12"
+   crs:Clarity2012="-10"
    crs:Dehaze="-2"
-   crs:Vibrance="-4"
-   crs:Saturation="0"
+   crs:Vibrance="-2"
+   crs:Saturation="-4"
    crs:HueAdjustmentRed="+2"
    crs:HueAdjustmentOrange="-4"
-   crs:HueAdjustmentYellow="-10"
-   crs:HueAdjustmentGreen="-12"
+   crs:HueAdjustmentYellow="-14"
+   crs:HueAdjustmentGreen="-18"
    crs:HueAdjustmentAqua="-8"
    crs:HueAdjustmentBlue="-5"
    crs:HueAdjustmentPurple="0"
    crs:HueAdjustmentMagenta="0"
    crs:SaturationAdjustmentRed="-5"
-   crs:SaturationAdjustmentOrange="-5"
+   crs:SaturationAdjustmentOrange="-4"
    crs:SaturationAdjustmentYellow="-20"
-   crs:SaturationAdjustmentGreen="-35"
-   crs:SaturationAdjustmentAqua="-18"
-   crs:SaturationAdjustmentBlue="-20"
+   crs:SaturationAdjustmentGreen="-38"
+   crs:SaturationAdjustmentAqua="-20"
+   crs:SaturationAdjustmentBlue="-24"
    crs:SaturationAdjustmentPurple="-30"
    crs:SaturationAdjustmentMagenta="-25"
    crs:LuminanceAdjustmentRed="+3"
@@ -57,8 +57,8 @@
    crs:LuminanceAdjustmentMagenta="0"
    crs:SplitToningShadowHue="210"
    crs:SplitToningShadowSaturation="4"
-   crs:SplitToningHighlightHue="38"
-   crs:SplitToningHighlightSaturation="10"
+   crs:SplitToningHighlightHue="40"
+   crs:SplitToningHighlightSaturation="12"
    crs:SplitToningBalance="+15"
    crs:ColorGradeMidtoneHue="0"
    crs:ColorGradeMidtoneSat="0"
@@ -69,7 +69,7 @@
    crs:ColorGradeGlobalHue="0"
    crs:ColorGradeGlobalSat="0"
    crs:ColorGradeGlobalLum="0"
-   crs:GrainAmount="16"
+   crs:GrainAmount="15"
    crs:GrainSize="22"
    crs:GrainFrequency="40"
    crs:Glow="0"
@@ -99,12 +99,12 @@
    </crs:SortName>
    <crs:Group>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Kodak Inspired - 15 Tones</rdf:li>
+     <rdf:li xml:lang="x-default">Kodak &amp; Warm Analog</rdf:li>
     </rdf:Alt>
    </crs:Group>
    <crs:Description>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Warna hangat halus, kulit peach, hijau redup; untuk potret. Desain orisinal terinspirasi nuansa Kodak; bukan preset resmi atau simulasi film terukur.</rdf:li>
+     <rdf:li xml:lang="x-default">Warna hangat halus, kulit peach bersih, hijau redup; untuk potret dan lifestyle.</rdf:li>
     </rdf:Alt>
    </crs:Description>
    <crs:ToneCurvePV2012>

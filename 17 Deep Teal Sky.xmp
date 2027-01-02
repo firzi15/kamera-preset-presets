@@ -21,56 +21,56 @@
    crs:ContactInfo=""
    crs:Version="19.0"
    crs:ProcessVersion="11.0"
-   crs:Contrast2012="+33"
-   crs:Highlights2012="-16"
-   crs:Shadows2012="-6"
-   crs:Whites2012="-16"
-   crs:Blacks2012="+16"
+   crs:Contrast2012="+18"
+   crs:Highlights2012="-24"
+   crs:Shadows2012="+12"
+   crs:Whites2012="-10"
+   crs:Blacks2012="+6"
    crs:Texture="0"
-   crs:Clarity2012="-2"
-   crs:Dehaze="+10"
-   crs:Vibrance="-16"
+   crs:Clarity2012="+8"
+   crs:Dehaze="+8"
+   crs:Vibrance="+4"
    crs:Saturation="0"
    crs:HueAdjustmentRed="0"
    crs:HueAdjustmentOrange="0"
    crs:HueAdjustmentYellow="0"
-   crs:HueAdjustmentGreen="0"
-   crs:HueAdjustmentAqua="+12"
-   crs:HueAdjustmentBlue="0"
+   crs:HueAdjustmentGreen="-20"
+   crs:HueAdjustmentAqua="-16"
+   crs:HueAdjustmentBlue="-24"
    crs:HueAdjustmentPurple="0"
    crs:HueAdjustmentMagenta="0"
    crs:SaturationAdjustmentRed="0"
    crs:SaturationAdjustmentOrange="0"
    crs:SaturationAdjustmentYellow="0"
-   crs:SaturationAdjustmentGreen="0"
-   crs:SaturationAdjustmentAqua="+2"
-   crs:SaturationAdjustmentBlue="+8"
+   crs:SaturationAdjustmentGreen="-25"
+   crs:SaturationAdjustmentAqua="+14"
+   crs:SaturationAdjustmentBlue="+6"
    crs:SaturationAdjustmentPurple="0"
    crs:SaturationAdjustmentMagenta="0"
    crs:LuminanceAdjustmentRed="0"
    crs:LuminanceAdjustmentOrange="0"
    crs:LuminanceAdjustmentYellow="0"
    crs:LuminanceAdjustmentGreen="0"
-   crs:LuminanceAdjustmentAqua="-4"
-   crs:LuminanceAdjustmentBlue="0"
+   crs:LuminanceAdjustmentAqua="-12"
+   crs:LuminanceAdjustmentBlue="-20"
    crs:LuminanceAdjustmentPurple="0"
    crs:LuminanceAdjustmentMagenta="0"
-   crs:SplitToningShadowHue="130"
-   crs:SplitToningShadowSaturation="10"
-   crs:SplitToningHighlightHue="21"
-   crs:SplitToningHighlightSaturation="4"
+   crs:SplitToningShadowHue="192"
+   crs:SplitToningShadowSaturation="14"
+   crs:SplitToningHighlightHue="38"
+   crs:SplitToningHighlightSaturation="10"
    crs:SplitToningBalance="0"
    crs:ColorGradeMidtoneHue="0"
    crs:ColorGradeMidtoneSat="0"
    crs:ColorGradeShadowLum="0"
    crs:ColorGradeMidtoneLum="0"
    crs:ColorGradeHighlightLum="0"
-   crs:ColorGradeBlending="26"
+   crs:ColorGradeBlending="50"
    crs:ColorGradeGlobalHue="0"
    crs:ColorGradeGlobalSat="0"
    crs:ColorGradeGlobalLum="0"
-   crs:GrainAmount="0"
-   crs:GrainSize="25"
+   crs:GrainAmount="8"
+   crs:GrainSize="22"
    crs:GrainFrequency="45"
    crs:Glow="0"
    crs:PostCropVignetteAmount="0"
@@ -84,7 +84,7 @@
    crs:HasSettings="True">
    <crs:Name>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">23 Deep Teal Sky</rdf:li>
+     <rdf:li xml:lang="x-default">17 Deep Teal Sky</rdf:li>
     </rdf:Alt>
    </crs:Name>
    <crs:ShortName>
@@ -94,52 +94,52 @@
    </crs:ShortName>
    <crs:SortName>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">23 Deep Teal Sky</rdf:li>
+     <rdf:li xml:lang="x-default">17 Deep Teal Sky</rdf:li>
     </rdf:Alt>
    </crs:SortName>
    <crs:Group>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Cafe and Travel Tones</rdf:li>
+     <rdf:li xml:lang="x-default">Cinema, Teal &amp; Night</rdf:li>
     </rdf:Alt>
    </crs:Group>
    <crs:Description>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Langit teal pekat, lebih gelap, bayangan kehijauan; untuk langit cerah, kota, dan interior mobil.</rdf:li>
+     <rdf:li xml:lang="x-default">Langit teal pekat bersih tanpa shadow muddy; untuk langit cerah, kota, dan travel.</rdf:li>
     </rdf:Alt>
    </crs:Description>
    <crs:ToneCurvePV2012>
     <rdf:Seq>
-     <rdf:li>0, 0</rdf:li>
-     <rdf:li>64, 62</rdf:li>
-     <rdf:li>128, 127</rdf:li>
-     <rdf:li>192, 192</rdf:li>
-     <rdf:li>255, 243</rdf:li>
+     <rdf:li>0, 6</rdf:li>
+     <rdf:li>64, 56</rdf:li>
+     <rdf:li>128, 126</rdf:li>
+     <rdf:li>192, 196</rdf:li>
+     <rdf:li>255, 248</rdf:li>
     </rdf:Seq>
    </crs:ToneCurvePV2012>
    <crs:ToneCurvePV2012Red>
     <rdf:Seq>
      <rdf:li>0, 0</rdf:li>
-     <rdf:li>64, 59</rdf:li>
-     <rdf:li>128, 104</rdf:li>
-     <rdf:li>192, 166</rdf:li>
+     <rdf:li>64, 62</rdf:li>
+     <rdf:li>128, 126</rdf:li>
+     <rdf:li>192, 190</rdf:li>
      <rdf:li>255, 255</rdf:li>
     </rdf:Seq>
    </crs:ToneCurvePV2012Red>
    <crs:ToneCurvePV2012Green>
     <rdf:Seq>
-     <rdf:li>0, 4</rdf:li>
-     <rdf:li>64, 55</rdf:li>
-     <rdf:li>128, 99</rdf:li>
-     <rdf:li>192, 164</rdf:li>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>64, 64</rdf:li>
+     <rdf:li>128, 128</rdf:li>
+     <rdf:li>192, 192</rdf:li>
      <rdf:li>255, 255</rdf:li>
     </rdf:Seq>
    </crs:ToneCurvePV2012Green>
    <crs:ToneCurvePV2012Blue>
     <rdf:Seq>
-     <rdf:li>0, 1</rdf:li>
-     <rdf:li>64, 59</rdf:li>
-     <rdf:li>128, 96</rdf:li>
-     <rdf:li>192, 160</rdf:li>
+     <rdf:li>0, 2</rdf:li>
+     <rdf:li>64, 66</rdf:li>
+     <rdf:li>128, 128</rdf:li>
+     <rdf:li>192, 192</rdf:li>
      <rdf:li>255, 255</rdf:li>
     </rdf:Seq>
    </crs:ToneCurvePV2012Blue>

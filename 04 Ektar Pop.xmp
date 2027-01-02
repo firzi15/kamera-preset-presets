@@ -21,15 +21,15 @@
    crs:ContactInfo=""
    crs:Version="19.0"
    crs:ProcessVersion="11.0"
-   crs:Contrast2012="+22"
+   crs:Contrast2012="+20"
    crs:Highlights2012="-22"
-   crs:Shadows2012="+10"
+   crs:Shadows2012="+14"
    crs:Whites2012="+8"
-   crs:Blacks2012="-20"
+   crs:Blacks2012="-14"
    crs:Texture="0"
    crs:Clarity2012="+5"
    crs:Dehaze="+2"
-   crs:Vibrance="+24"
+   crs:Vibrance="+22"
    crs:Saturation="0"
    crs:HueAdjustmentRed="-4"
    crs:HueAdjustmentOrange="-4"
@@ -39,7 +39,7 @@
    crs:HueAdjustmentBlue="-12"
    crs:HueAdjustmentPurple="0"
    crs:HueAdjustmentMagenta="0"
-   crs:SaturationAdjustmentRed="+14"
+   crs:SaturationAdjustmentRed="+12"
    crs:SaturationAdjustmentOrange="0"
    crs:SaturationAdjustmentYellow="+6"
    crs:SaturationAdjustmentGreen="-8"
@@ -47,8 +47,8 @@
    crs:SaturationAdjustmentBlue="+14"
    crs:SaturationAdjustmentPurple="-8"
    crs:SaturationAdjustmentMagenta="-8"
-   crs:LuminanceAdjustmentRed="-4"
-   crs:LuminanceAdjustmentOrange="+5"
+   crs:LuminanceAdjustmentRed="-2"
+   crs:LuminanceAdjustmentOrange="+6"
    crs:LuminanceAdjustmentYellow="+4"
    crs:LuminanceAdjustmentGreen="-4"
    crs:LuminanceAdjustmentAqua="-3"
@@ -99,20 +99,20 @@
    </crs:SortName>
    <crs:Group>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Kodak Inspired - 15 Tones</rdf:li>
+     <rdf:li xml:lang="x-default">Kodak &amp; Warm Analog</rdf:li>
     </rdf:Alt>
    </crs:Group>
    <crs:Description>
     <rdf:Alt>
-     <rdf:li xml:lang="x-default">Merah tegas, biru pekat, warna kaya dan hitam lebih kuat; untuk travel. Desain orisinal terinspirasi nuansa Kodak; bukan preset resmi atau simulasi film terukur.</rdf:li>
+     <rdf:li xml:lang="x-default">Merah tegas, biru pekat, warna kaya dan hitam lebih dalam; untuk travel.</rdf:li>
     </rdf:Alt>
    </crs:Description>
    <crs:ToneCurvePV2012>
     <rdf:Seq>
-     <rdf:li>0, 2</rdf:li>
-     <rdf:li>48, 31</rdf:li>
+     <rdf:li>0, 4</rdf:li>
+     <rdf:li>48, 34</rdf:li>
      <rdf:li>128, 128</rdf:li>
-     <rdf:li>208, 225</rdf:li>
+     <rdf:li>208, 224</rdf:li>
      <rdf:li>255, 254</rdf:li>
     </rdf:Seq>
    </crs:ToneCurvePV2012>
